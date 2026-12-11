@@ -16,6 +16,5 @@ runs-on: ubuntu-latest
 steps:
 - name: Checkout repository
 uses: actions/checkout@v7
-
-  -name: Register CI  gate
-    run: echo "CI gate registered"
+- name: Register CI  gate
+ run: echo "CI gate registered"
