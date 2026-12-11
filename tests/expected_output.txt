@@ -1,0 +1,24 @@
+# Payment Transaction Ledger
+
+- Maintainer ID: 241008872
+- High-value threshold: 600.00
+
+## Summary
+
+| Metric | Value |
+|---|---:|
+| Total transactions | 5 |
+| Successful transactions | 4 |
+| Failed transactions | 1 |
+| Successful amount total | 1650.00 |
+| High-value transactions | 2 |
+
+## Transactions
+
+| Transaction ID | Customer ID | Amount | Currency | Status |
+|---|---|---:|---|---|
+| TEST001 | USER001 | 100.00 | EGP | SUCCESS |
+| TEST002 | USER002 | 700.00 | EGP | SUCCESS |
+| TEST003 | USER003 | 50.00 | EGP | FAILED |
+| TEST004 | USER004 | 600.00 | EGP | SUCCESS |
+| TEST005 | USER005 | 250.00 | EGP | SUCCESS |
