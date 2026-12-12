@@ -1,9 +1,14 @@
+
 name: Payment Ledger CI
 
 on:
   push:
     branches:
       - main
+      - feature/**
+    paths-ignore:
+      - "REPORT.md"
+
   pull_request:
     branches:
       - main
@@ -16,5 +21,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Register CI gate
-        run: echo "CI gate registered!"
+      - name: Set up Bash scripts
+        run: chmod +x scripts/*.sh
+
+      - name: Run five-phase quality gate
+        run: ./scripts/check_ledger.sh
+
+      - name: Upload ledger report
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: payment-ledger-report
+          path: REPORT.md
+
